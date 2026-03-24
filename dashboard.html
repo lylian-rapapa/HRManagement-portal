@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Resources Portal | Employee Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Human Resources Portal</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Welcome back, <span id="employeeName">Employee</span>!</h2>
+            <p>Your HR dashboard overview</p>
+        </section>
+
+        <section class="dashboard-grid">
+            <div class="dashboard-card">
+                <h3>📊 My Profile</h3>
+                <p>View and update your personal information</p>
+                <button class="dashboard-btn" onclick="showProfileModal()">View Profile</button>
+            </div>
+            <div class="dashboard-card">
+                <h3>💰 Pay & Benefits</h3>
+                <p>Check your salary, benefits, and deductions</p>
+                <button class="dashboard-btn" onclick="showPayrollModal()">View Details</button>
+            </div>
+            <div class="dashboard-card">
+                <h3>📅 Time Off</h3>
+                <p>Request time off and view your balance</p>
+                <button class="dashboard-btn" onclick="showTimeOffModal()">Manage Time Off</button>
+            </div>
+            <div class="dashboard-card">
+                <h3>📚 Training</h3>
+                <p>View enrolled courses and progress</p>
+                <a href="training.html" class="dashboard-btn">View Training</a>
+            </div>
+            <div class="dashboard-card">
+                <h3>📄 Documents</h3>
+                <p>Access important HR documents</p>
+                <button class="dashboard-btn" onclick="showDocumentsModal()">View Documents</button>
+            </div>
+            <div class="dashboard-card">
+                <h3>💬 Support</h3>
+                <p>Contact HR for assistance</p>
+                <a href="index.html#contact" class="dashboard-btn">Get Help</a>
+            </div>
+        </section>
+
+        <section class="quick-actions">
+            <h3>Quick Actions</h3>
+            <div class="actions-grid">
+                <button class="action-btn" onclick="showTimeOffModal()">
+                    <span class="action-icon">📅</span>
+                    <span>Request Time Off</span>
+                </button>
+                <button class="action-btn" onclick="showProfileModal()">
+                    <span class="action-icon">👤</span>
+                    <span>Update Profile</span>
+                </button>
+                <a href="training.html" class="action-btn">
+                    <span class="action-icon">📚</span>
+                    <span>Enroll in Training</span>
+                </a>
+                <button class="action-btn" onclick="showPayrollModal()">
+                    <span class="action-icon">💰</span>
+                    <span>View Pay Stub</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="recent-activity">
+            <h3>Recent Activity</h3>
+            <div class="activity-list">
+                <div class="activity-item">
+                    <div class="activity-icon">✅</div>
+                    <div class="activity-content">
+                        <p>Time off request approved</p>
+                        <span class="activity-date">2 days ago</span>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon">📚</div>
+                    <div class="activity-content">
+                        <p>Completed "Leadership Essentials" course</p>
+                        <span class="activity-date">1 week ago</span>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon">💰</div>
+                    <div class="activity-content">
+                        <p>Payroll processed for November</p>
+                        <span class="activity-date">2 weeks ago</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Human Resources Management Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

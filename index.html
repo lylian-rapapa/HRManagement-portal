@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Resources Portal | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Human Resources Management Portal</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="culture.html">Company Culture</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="benefits.html">Benefits</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Welcome to the Human Resources Management Portal</h2>
+                <p>Your central hub for employee resources, company updates, and career development.</p>
+                <a href="careers.html" class="cta-button">Explore Opportunities</a>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Portal Highlights</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>🏢 Company Culture</h3>
+                    <p>Discover what makes our workplace unique and our core values.</p>
+                    <a href="culture.html">Learn More →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>💼 Career Opportunities</h3>
+                    <p>View current job openings and join our growing team.</p>
+                    <a href="careers.html">View Jobs →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>🎁 Employee Benefits</h3>
+                    <p>Explore comprehensive benefits designed for your wellbeing.</p>
+                    <a href="benefits.html">See Benefits →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>📚 Training & Development</h3>
+                    <p>Access learning resources and grow your career with us.</p>
+                    <a href="training.html">Start Learning →</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="staff-showcase">
+            <h2>Meet Our Team</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Staff member">
+                    <h4>Sarah Johnson</h4>
+                    <p>HR Director</p>
+                </div>
+                <div class="staff-card">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Staff member">
+                    <h4>Michael Chen</h4>
+                    <p>IT Manager</p>
+                </div>
+                <div class="staff-card">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Staff member">
+                    <h4>Emily Rodriguez</h4>
+                    <p>Marketing Lead</p>
+                </div>
+                <div class="staff-card">
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Staff member">
+                    <h4>David Kim</h4>
+                    <p>Senior Developer</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h2>Contact HR</h2>
+            <p>Have questions? We're here to help.</p>
+            <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contactName">Name *</label>
+                        <input type="text" id="contactName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email *</label>
+                        <input type="email" id="contactEmail" name="email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="contactSubject">Subject</label>
+                    <select id="contactSubject" name="subject">
+                        <option value="">Select a topic</option>
+                        <option value="benefits">Benefits Questions</option>
+                        <option value="careers">Career Opportunities</option>
+                        <option value="training">Training & Development</option>
+                        <option value="culture">Company Culture</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">Message *</label>
+                    <textarea id="contactMessage" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Human Resources Management Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
